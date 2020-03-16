@@ -5,9 +5,9 @@
 In this tutorial, we have learned about ontologies and creating ontologies using _**Protege**_
 
 ## Objective
-The objective of this tutorial is to get the instructions from in class example ontology and follow them as well as creating a new ontology of our own
+The objective of this tutorial is to get the instructions from in class example in order to create an ontology and follow them as well as creating a new ontology of our own
 
-## Methods/Implementation:
+## Methods/Implementation for in class example:
 I have followed the instructions from the class and created the example provided in-class using as shown below:
 
 ## The basic class structure created:
