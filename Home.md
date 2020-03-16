@@ -34,6 +34,8 @@ I have followed the instructions from the class and created the example provided
 
 ## Displaying Ontology using VOWL:
 
+![Screen Shot 2020-03-16 at 2 42 49 AM](https://user-images.githubusercontent.com/22124420/76736831-96412200-6735-11ea-9535-b4738f034385.png)
+
 
 ## Steps followed for ICP:
 I have followed the same steps in order to create my own ontology
