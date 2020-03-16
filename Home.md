@@ -38,31 +38,31 @@ I have followed the instructions from the class and created the example provided
 
 
 ## Steps followed for ICP:
-I have followed the same steps in order to create my own ontology of university. In this ontology I have classes like students and lecturers. Those are my basic entities
-
-1. The entities:
+1. The entities: I have followed the same steps in order to create my own ontology of university. In this ontology, I have classes like students and lecturers. Those are my basic entities
 
 ![Screen Shot 2020-03-16 at 1 29 32 AM](https://user-images.githubusercontent.com/22124420/76736118-372edd80-6734-11ea-9eb6-ec4280ed5524.png)
 
+2. The predicates:
 The Object properties and the data properties for the classes are added eventually
 
 ![Screen Shot 2020-03-16 at 1 57 53 AM](https://user-images.githubusercontent.com/22124420/76736120-37c77400-6734-11ea-9880-7774ca033c73.png)
+
 ![Screen Shot 2020-03-16 at 2 00 45 AM](https://user-images.githubusercontent.com/22124420/76736121-37c77400-6734-11ea-8d79-36fe2413ef10.png)
+
 ![Screen Shot 2020-03-16 at 2 21 04 AM](https://user-images.githubusercontent.com/22124420/76736122-38600a80-6734-11ea-9653-97c788113ed0.png)
+
 ![Screen Shot 2020-03-16 at 2 21 42 AM](https://user-images.githubusercontent.com/22124420/76736123-38600a80-6734-11ea-8f62-116d4fd7a8f2.png)
-![Screen Shot 2020-03-16 at 2 23 26 AM](https://user-images.githubusercontent.com/22124420/76736125-38600a80-6734-11ea-91ed-4a4742b2af47.png)
-![Screen Shot 2020-03-16 at 2 26 54 AM](https://user-images.githubusercontent.com/22124420/76736127-38f8a100-6734-11ea-80fb-a8ef21422743.png)
-![Screen Shot 2020-03-16 at 2 42 18 AM](https://user-images.githubusercontent.com/22124420/76736128-38f8a100-6734-11ea-8ced-50810fb73a57.png)
-
-
-
-2. The predicates:
-
 
 3. The triplets:
 
+![Screen Shot 2020-03-16 at 2 23 26 AM](https://user-images.githubusercontent.com/22124420/76736125-38600a80-6734-11ea-91ed-4a4742b2af47.png)
 
-Displaying Ontology using VOWL:
+![Screen Shot 2020-03-16 at 2 26 54 AM](https://user-images.githubusercontent.com/22124420/76736127-38f8a100-6734-11ea-80fb-a8ef21422743.png)
+
+## Displaying Ontology using VOWL:
+![Screen Shot 2020-03-16 at 2 42 18 AM](https://user-images.githubusercontent.com/22124420/76736128-38f8a100-6734-11ea-8ced-50810fb73a57.png)
+
+
 
 
 
