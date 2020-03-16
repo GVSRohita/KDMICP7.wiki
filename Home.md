@@ -38,12 +38,14 @@ I have followed the instructions from the class and created the example provided
 
 
 ## Steps followed for ICP:
-I have followed the same steps in order to create my own ontology
+I have followed the same steps in order to create my own ontology of university. In this ontology I have classes like students and lecturers. Those are my basic entities
 
 1. The entities:
 
-
 ![Screen Shot 2020-03-16 at 1 29 32 AM](https://user-images.githubusercontent.com/22124420/76736118-372edd80-6734-11ea-9eb6-ec4280ed5524.png)
+
+The Object properties and the data properties for the classes are added eventually
+
 ![Screen Shot 2020-03-16 at 1 57 53 AM](https://user-images.githubusercontent.com/22124420/76736120-37c77400-6734-11ea-9880-7774ca033c73.png)
 ![Screen Shot 2020-03-16 at 2 00 45 AM](https://user-images.githubusercontent.com/22124420/76736121-37c77400-6734-11ea-8d79-36fe2413ef10.png)
 ![Screen Shot 2020-03-16 at 2 21 04 AM](https://user-images.githubusercontent.com/22124420/76736122-38600a80-6734-11ea-9653-97c788113ed0.png)
